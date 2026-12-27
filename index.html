@@ -71,7 +71,7 @@ footer p{max-width:700px;margin:0 auto 8px}
 <div class="shelf"><img data-c="0" alt=""><img data-c="1" alt=""><img data-c="2" alt=""><img data-c="3" alt=""><img data-c="4" alt=""><img data-c="5" alt=""><img data-c="6" alt=""></div>
 <div class="old">De <s>R$150</s> por apenas</div>
 <div class="price">R$29,90</div>
-<a class="btn buy" href="#">Quero meu Box de Sucesso</a>
+<a class="btn buy" href="https://pay.cakto.com.br/35rn4ru_293743?affiliate=RgeULHzr">Quero meu Box de Sucesso</a>
 <div id="timer" hidden></div>
 <div class="safe">✓ Acesso imediato &nbsp; ✓ 7 dias de garantia</div>
 </div></section></header>
@@ -101,7 +101,7 @@ footer p{max-width:700px;margin:0 auto 8px}
 <ul><li>Procrastinação e Vício no Celular</li><li>Campeão em Vendas</li><li>Mentalidade de Sucesso</li><li>Como se Livrar da Pornografia</li><li>12 Regras para Manter a Disciplina</li><li>Controle Emocional</li><li>A Chave para Relacionamentos Saudáveis e Felizes</li></ul>
 <div class="old">De <s>R$150</s> por</div>
 <div class="price">R$29,90</div>
-<a class="btn buy" href="#">Garantir meu acesso agora</a>
+<a class="btn buy" href="https://pay.cakto.com.br/35rn4ru_293743?affiliate=RgeULHzr">Garantir meu acesso agora</a>
 <div class="safe">Você será levado à página de pagamento</div>
 </div>
 </div></section>
@@ -143,7 +143,7 @@ footer p{max-width:700px;margin:0 auto 8px}
 <section style="text-align:center"><div class="wrap">
 <h2>Daqui a 30 dias você pode estar <em>no mesmo lugar</em>. Ou não.</h2>
 <p class="sub">O primeiro passo custa R$29,90.</p>
-<a class="btn buy" href="#">Quero começar hoje</a>
+<a class="btn buy" href="https://pay.cakto.com.br/35rn4ru_293743?affiliate=RgeULHzr">Quero começar hoje</a>
 <div class="safe">✓ Acesso imediato &nbsp; ✓ 7 dias de garantia</div>
 </div></section>
 
@@ -152,11 +152,11 @@ footer p{max-width:700px;margin:0 auto 8px}
 <p>Box de Sucesso</p>
 </footer>
 
-<div class="sticky" id="sticky"><div><s style="color:#ff5a5a">R$150</s> <b style="color:#46d424;font-size:1.3rem">R$29,90</b></div><a class="btn buy" href="#">Comprar</a></div>
+<div class="sticky" id="sticky"><div><s style="color:#ff5a5a">R$150</s> <b style="color:#46d424;font-size:1.3rem">R$29,90</b></div><a class="btn buy" href="https://pay.cakto.com.br/35rn4ru_293743?affiliate=RgeULHzr">Comprar</a></div>
 
 <script>
 // ===== CONFIGURE AQUI =====
-const LINK_CHECKOUT = "COLE_SEU_LINK_AQUI";
+const LINK_CHECKOUT = "https://pay.cakto.com.br/35rn4ru_293743?affiliate=RgeULHzr";
 // Opcional: prazo REAL do fim da oferta. Ex.: "2027-01-03T23:59:00-03:00". Vazio = sem contador.
 const FIM_DA_OFERTA = "";
 // ==========================
@@ -164,7 +164,7 @@ const FIM_DA_OFERTA = "";
 if (LINK_CHECKOUT.startsWith("http")) {
   // repassa UTMs do anúncio para o checkout
   const url = new URL(LINK_CHECKOUT);
-  new URLSearchParams(location.search).forEach((v,k)=>url.searchParams.set(k,v));
+  new URLSearchParams(location.search).forEach((v,k)=>{ if(/^(utm_|src$|sck$|fbclid$)/.test(k)) url.searchParams.set(k,v); });
   document.querySelectorAll(".buy").forEach(a=>a.href=url);
 }
 const capas=document.querySelectorAll(".book img");
